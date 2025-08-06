@@ -1,0 +1,11 @@
+# Dependências básicas para MCP
+langchain
+langchain-community
+langchain-ollama
+pydantic
+
+# Para demo avançada (opcional)
+fastapi
+uvicorn
+httpx
+nest-asyncio
